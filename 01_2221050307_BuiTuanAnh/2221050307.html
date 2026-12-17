@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+     body{
+            margin: 0;
+            padding: 0;
+
+        }
+        header{
+            display : flex;
+            justify-content: space-between;
+            align-items: center;
+            margin: 0 auto;
+            padding: 10px 50px;
+            width: 90%;
+            border : 1px solid rgba(24, 23, 23, 0.668);
+            margin-top: 10px;
+        }
+        .khoi-trai{
+            display: flex;
+            padding : 10px;
+            gap : 20px;
+            display : flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        .menu{
+           
+            text-align: center;
+            padding: 10px;
+        }
+        .danh-sach-muc{
+        
+            list-style: none;
+            display: flex;
+            margin: 0;
+            padding: 0;
+            gap: 15px;
+        }
+        .muc{
+            color: white;
+            
+        }
+        a{
+        
+            text-decoration: none;
+            color: rgb(31, 28, 28);
+        }
+        .mua-goi{
+        color: white;
+        background-color:rgb(227, 99, 13);
+        width: 90px;
+        height: 40px;
+        border-radius: 5px;
+        }
+        .khoi-chinh{
+            margin-top: 10px;
+            border : 1px solid rgba(24, 16, 16, 0.771);
+            border-radius: 10px;
+            height: 200px;
+            display:flex;
+            
+            justify-content: space-between;
+            padding: 10px 10px;
+
+        }
+        main{
+            width: 90%;
+            margin: 0 auto;
+        }
+        .trai{
+           background-color:rgb(59, 29, 29);
+           width: 45%;
+        }
+        .phai{
+            background-color:rgb(95, 213, 187);
+            width: 45%;
+        }
+        .tin{
+            height:300px;
+            margin: 20px auto;
+        }
+        .tin-1{
+            width: 95%;
+            margin: auto;
+            display: flex;
+            justify-content: space-between;
+            padding: 10px;
+        }
+        h3{
+            margin:0;
+        }
+        .danh-sach-tin{
+            justify-content: space-between;
+            width:95%;
+            margin: auto;
+            padding: 10px;
+            display: flex;
+        }
+        .bai-viet{
+            width: 25%;
+            margin-right: 20px;
+            border : 1px solid rgba(24, 16, 16, 0.771);
+            border-radius: 10px;
+        }
+        
+        img{
+            width: 100%;
+            height: 20vh;
+            border-radius: 10px;
+        }
+        
+        
+        .tin-tuc{
+            display: flex;
+            justify-content: space-between;
+            margin-bottom: 30px;
+            border-bottom: 1px solid #a3aaae ;
+            padding-bottom: 10px ; 
+            align-items: center;
+        }
+        footer{
+            width: 90%;
+            margin: 0 auto;
+            background-color:rgb(203, 191, 191);
+        }
+       
+    </style>
+</head>
+<body>
+    <header>
+    <div class="khoi-trai">
+    <div class="logo">
+        <img class="logo1" src="logo1.png" alt="">
+    </div>
+   <nav class="menu">
+            <ul class="danh-sach-muc">
+                <li class="muc"><a href="#">Trang chủ </a></li>
+                <li class="muc"><a href="#">Giới Thiệu </a></li>
+                <li class="muc"><a href="#"> Dịch Vụ</a></li>
+                <li class="muc"><a href="#">Tin Tức</a></li>
+                <li class="muc"><a href="#">Liên Hệ</a></li>
+            </ul>
+        </nav>
+    </div>
+    <div class="menu-phai">
+            <button class="mua-goi">NÚT CTA</button>
+        </div>
+    </header>
+    <main>
+        <div class="khoi-chinh">
+            <div class="trai">1</div>
+            <div class="phai">2</div>
+        </div>
+        <div class="tin">
+                    <div class="tin-1">
+                        <h3 class="tieu-de">NỘI DUNG NỔI BẬT</h3>
+                        
+                    </div>
+                    <div class="danh-sach-tin">
+                        <div class="bai-viet">
+                            <div class="bai-viet-khoi-anh">
+                                <img src="no img.png" alt="">
+                            </div>
+                            
+                        </div>
+                        <div class="bai-viet">
+                            <div class="bai-viet-khoi-anh">
+                                <img src="no img.png" alt="">
+                            </div>
+                            
+                        </div>
+                        <div class="bai-viet">
+                            <div class="bai-viet-khoi-anh">
+                                <img src="tin3.png" alt="">
+                            </div>
+                            
+                        </div>
+                    </div>
+
+                </div>
+    </main>
+    <footer>
+        <nav class="menu">
+            <ul class="danh-sach-muc">
+                <li class="muc"><a href="#">Thông tin liên hệ </a></li>
+                <li class="muc"><a href="#">Liên kết </a></li>
+                <li class="muc"><a href="#"> bản quyền</a></li>
+                
+            </ul>
+        </nav>
+    </footer>
+</body>
+</html>
