@@ -1,4 +1,5 @@
 <?php
+ob_start();
 session_start();
 include "connect.php";
 ?>
@@ -13,9 +14,9 @@ include "connect.php";
     <header>
         <nav class="danh-muc">
             <ul class="danh-sach-muc">
-                <img class="logo" src="img/logo.jpg" alt="Logo">
+                <img class="logo" src="img/logo2.jpg" alt="Logo">
                 <li class="muc dang-chon"><a class="lien-ket-muc" href="index.php?trang=trangchu">Trang chủ</a></li>
-
+                <li class="muc"><a class="lien-ket-muc" href="index.php?trang=tracuu">Tra cứu đơn hàng</a></li>
                 <?php if (isset($_SESSION['vai_tro']) && $_SESSION['vai_tro'] == 1) { ?>
                     <li class="muc"><a class="lien-ket-muc" href="index.php?trang=danhmuc">QL Danh mục</a></li>
                     <li class="muc"><a class="lien-ket-muc" href="index.php?trang=sanpham">QL Sản phẩm</a></li>
@@ -31,7 +32,7 @@ include "connect.php";
             </ul>
         </nav>
         <div class="chuc-nang">
-            <img class="avata" src="img/avatar.jpg" alt="">
+            <img class="avata" src="img/avatar1.jpg" alt="">
         </div>
     </header>
 
@@ -41,6 +42,18 @@ include "connect.php";
             $trang = $_GET['trang'];
         } else {
             $trang = 'trangchu';
+        }
+
+        // Chặn khách/chưa đăng nhập gõ thẳng URL trang quản trị
+        $trang_admin = [
+            'danhmuc', 'themmoidanhmuc', 'capnhatdanhmuc', 'xoadanhmuc',
+            'sanpham', 'themmoisanpham', 'capnhatsanpham', 'xoasanpham',
+            'donhang',
+            'taikhoan', 'themmoitaikhoan', 'capnhattaikhoan', 'xoataikhoan'
+        ];
+        if (in_array($trang, $trang_admin) && (!isset($_SESSION['vai_tro']) || $_SESSION['vai_tro'] != 1)) {
+            echo "<script>alert('Bạn không có quyền truy cập trang này!'); window.location='index.php';</script>";
+            exit;
         }
 
         switch ($trang) {
@@ -89,9 +102,12 @@ include "connect.php";
             case 'xoataikhoan':
                 include "xoataikhoan.php";
                 break;
+            case 'tracuu': include "tracuu.php"; 
+                break;
             default:
                 include "trangchu.php";
                 break;
+                
         }
         ?>
     </main>

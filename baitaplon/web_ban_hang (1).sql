@@ -3,7 +3,7 @@
 -- https://www.phpmyadmin.net/
 --
 -- Host: localhost:3306
--- Generation Time: Dec 09, 2026 at 04:03 PM
+-- Generation Time: Dec 19, 2026 at 03:54 PM
 -- Server version: 8.4.3
 -- PHP Version: 8.3.36
 
@@ -100,7 +100,13 @@ CREATE TABLE `san_pham` (
 
 INSERT INTO `san_pham` (`id`, `ten_sp`, `gia`, `hinh_anh`, `mo_ta`, `id_danh_muc`) VALUES
 (1, 'Trà sữa trân châu', 25000, 'trasua.jpg', 'Trà sữa thơm béo, nhiều trân châu', 1),
-(2, 'Bánh tráng trộn', 20000, 'banhtrang.jpg', 'Bánh tráng Tây Ninh đầy đủ topping', 2);
+(2, 'Bánh tráng trộn', 20000, 'banhtrang.jpg', 'Bánh tráng Tây Ninh đầy đủ topping', 2),
+(3, 'khoai America ', 20000, 'Gemini_Generated_Image_fbee67df65820f53 (3).png', 'củ khoai được trồng ở mĩ gọt vỏ ở pháp cắt ở trung quốc và chiên ở Việt Nam', 1),
+(4, 'trà chanh', 15000, 'Gemini_Generated_Image_fbee67df65820f53 (8).png', 'chanh vàng châu phi', 1),
+(5, 'chân đà điểu mini sả tắc', 45000, 'Gemini_Generated_Image_fbee67df65820f53 (7).png', 'chân đà điểu mini thơm ngon ', 2),
+(6, 'xúc xich rán', 30000, 'Gemini_Generated_Image_fbee67df65820f53 (6).png', 'xúc xích ponnie 99% thịt\r\n', 2),
+(7, 'pizza Việt Nam', 35000, 'Gemini_Generated_Image_fbee67df65820f53 (5).png', 'Pizza Việt Nam được sản xuất tại Việt Nam', 2),
+(8, 'Matcha latte', 40000, 'Gemini_Generated_Image_fbee67df65820f53 (1).png', 'được làm từ sữa của những chú bò mông cổ và lá trà trên đỉnh núi phú sĩ', 1);
 
 --
 -- Indexes for dumped tables
@@ -156,7 +162,7 @@ ALTER TABLE `nguoi_dung`
 -- AUTO_INCREMENT for table `san_pham`
 --
 ALTER TABLE `san_pham`
-  MODIFY `id` int NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=3;
+  MODIFY `id` int NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=9;
 COMMIT;
 
 /*!40101 SET CHARACTER_SET_CLIENT=@OLD_CHARACTER_SET_CLIENT */;
